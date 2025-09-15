@@ -57,7 +57,7 @@
 
 ---
 
-## FUTURE IDEAS FOR US
+## FUTURE IDEAS
 - Refracture Code (its messy)
 - Games Stealing (Riot,Epic,Steam stealing)
 - Self Destruct (Melt file)
